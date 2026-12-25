@@ -1,16 +1,20 @@
-# Hi, I'm Dev  
+# Hi, I'm Dev 👋
 
-Final-year Computer Science student at Lovely Professional University, Punjab, India.
+Software Developer at Capgemini | Computer Science Graduate, LPU, India.
 
-.NET Developer Intern — Capgemini  
-AI Trainer (Former) — Outlier  
-Trained in DSA — LinuxSocial  
-Tech Stack — React, Node.js, PostgreSQL, Docker, .NET, AWS   
-Interests — Scalable applications, backend development, homelabbing, problem solving     
+- **Current Role** — .NET Developer at Capgemini
+- **Former Roles** — .NET Developer Intern at Capgemini, AI Trainer at Outlier
+- **Programming Languages** — C++, C#, JavaScript, TypeScript, Python
+- **Backend** — ASP.NET Core, Node.js, Express.js, REST APIs, Microservices
+- **Frontend** — React, Next.js, Tailwind CSS
+- **Databases** — PostgreSQL, SQL Server, MongoDB
+- **Cloud & DevOps** — AWS, Azure, Docker, GitHub Actions, RabbitMQ
+- **AI Development** — LLMs, RAG, Multi-Agent Systems
+- **Interests** — System Design, Scalable Applications, Backend Engineering, Homelabbing, Problem Solving
 
 ### Connect with me
 
-• [LinkedIn](https://www.linkedin.com/in/dev-dibyanshu/)     
-• [Portfolio](https://dev-dibyanshu.github.io/Portfolio/)    
-• [LeetCode](https://leetcode.com/u/dev-dibyanshu/)  
-• [sd0094668@gmail.com](mailto:sd0094668@gmail.com)  
+- [LinkedIn](https://www.linkedin.com/in/dev-dibyanshu/)
+- [Portfolio](https://dev-dibyanshu.github.io/Portfolio/)
+- [LeetCode](https://leetcode.com/u/dev-dibyanshu/)
+- [Email](mailto:sd0094668@gmail.com)
